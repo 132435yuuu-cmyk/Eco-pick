@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plastic5 - 5분 안에 플라스틱 솔루션 (기획 보고서)</title>
+  <style>
+    /* Reset & base */
+    :root{
+      --bg:#f6f8fb; --card:#ffffff; --muted:#6b7280; --accent:#0f766e; --glass: rgba(255,255,255,0.6);
+      --max-width:980px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Noto Sans KR',"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,#eef2f6 0%, #f8fafc 100%);
+      color:#0b1220;display:flex;justify-content:center;padding:28px;
+    }
+    .wrap{width:100%;max-width:var(--max-width)}
+
+    header{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+    .logo{
+      width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#2563eb);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;box-shadow:0 6px 18px rgba(15,118,110,0.12)
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(15,20,30,0.06)}
+
+    /* content */
+    article h2{margin-top:6px}
+    .meta{display:flex;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+
+    .kpi{display:flex;gap:8px;margin-top:12px}
+    .kpi .item{background:linear-gradient(180deg,#f8fafc,#ffffff);padding:10px;border-radius:10px;flex:1;text-align:center}
+    .kpi b{display:block;font-size:18px}
+
+    /* accordion */
+    .accordion{margin-top:12px}
+    .section{border-radius:10px;padding:12px;margin-bottom:10px;border:1px solid #eef2f6}
+    .section h3{margin:0;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+    .section p{margin:10px 0 0;color:#213547}
+    .section .meta-sm{color:var(--muted);font-size:13px}
+
+    /* table */
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:8px;text-align:left;border-bottom:1px solid #f1f5f9}
+    th{background:#f8fafc}
+
+    /* sidebar */
+    aside{position:relative}
+    .side-actions{display:flex;flex-direction:column;gap:8px}
+    button.action{padding:10px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+    button.ghost{background:transparent;border:1px solid #e6eef0;color:#064e47}
+
+    /* responsive */
+    @media (max-width:900px){main{grid-template-columns:1fr}aside{order:2}}
+
+    footer{margin-top:16px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small helpers */
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef7f6;color:#065a52;font-weight:600;font-size:13px}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">P5</div>
+      <div>
+        <h1>Plastic5 — 5분 안에 플라스틱 솔루션</h1>
+        <p class="lead">미세플라스틱 저감을 위한 청소년 주도 정보 큐레이션 서비스 (기획 보고서)</p>
+      </div>
+    </header>
+
+    <main>
+      <article class="card">
+        <div class="meta">프로젝트명: <b>Plastic5</b> · 작성자: 고등학생 팀 · 버전: 1.0</div>
+
+        <section style="margin-top:12px">
+          <h2>1. 기획 배경</h2>
+          <p>최근 미세플라스틱이 해양 생태계 및 인간 건강에 미치는 영향이 증가하고 있습니다. 대부분의 일반 시민은 문제를 인식하나, <b>구체적 실천 방법</b>을 찾기 어렵습니다. Plastic5는 신뢰 가능한 자료를 기반으로 5분 이내에 이해 가능한 실천형 정보를 제공해 실천을 촉진합니다.</p>
+        </section>
+
+        <div class="kpi">
+          <div class="item"><b>목표</b><span class="muted">실천 가능한 정보 제공</span></div>
+          <div class="item"><b>채널</b><span class="muted">SNS · 웹</span></div>
+          <div class="item"><b>초기기간</b><span class="muted">6개월</span></div>
+        </div>
+
+        <div class="accordion">
+          <div class="section" data-open>
+            <h3>2. 프로젝트 목표 <span class="muted">(클릭해 펼치기)</span></h3>
+            <div class="body">
+              <p><b>핵심 목표:</b> 미세플라스틱 저감을 위한 구체적·신뢰성 있는 정보를 누구나 쉽고 빠르게 접근하도록 제공합니다.</p>
+              <p><b>세부 목표:</b> ① 신뢰도 높은 자료 요약 제작 ② SNS·웹으로 전파 ③ 실천률 향상</p>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>3. 주요 내용 <span class="muted">(콘텐츠 구성)</span></h3>
+            <div class="body">
+              <p><b>형태:</b> 웹사이트 및 SNS(인스타, 블로그, 유튜브 숏폼)</p>
+              <p><b>콘텐츠:</b> 하루 1회 카드뉴스, '5분 요약' 리포트, 출처 명시</p>
+
+              <table>
+                <thead><tr><th>주제</th><th>5분 요약 예시</th></tr></thead>
+                <tbody>
+                  <tr><td>세탁 시 미세섬유 줄이기</td><td>세탁망 사용 · 저온세탁 · 합성섬유 줄이기</td></tr>
+                  <tr><td>대체소재</td><td>PLA, PHA 등 생분해성 소재 소개</td></tr>
+                  <tr><td>규제 정책</td><td>EU 사례 등 국가별 정책 요약</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>4. 차별성</h3>
+            <div class="body">
+              <p>기존 캠페인이 행동 촉구에 중점을 둔 반면, Plastic5는 '자료 기반의 실천법'을 빠르게 제공해 접근성을 높입니다. 위키피디아를 제외한 정부·단체·학술 자료만을 사용합니다.</p>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>5. 운영 계획</h3>
+            <div class="body">
+              <p><b>1단계 (1개월):</b> 팀 구성 · 출처 확보 · 포맷 기획</p>
+              <p><b>2단계 (2개월):</b> 카드뉴스 10편 제작 · SNS 업로드 시작</p>
+              <p><b>3단계 (3개월):</b> 학교 홍보 · 설문조사 · 개선</p>
+              <p><b>4단계 (4~6개월):</b> 지역 단체 협업 · 웹사이트 구축</p>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>6. 기대 효과</h3>
+            <div class="body">
+              <ul>
+                <li>환경 인식 제고</li>
+                <li>정보 접근성 향상</li>
+                <li>청소년 주도 프로젝트 활성화</li>
+                <li>공모전/교육 자료로 재활용 가능</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>7. 향후 발전 방향</h3>
+            <div class="body">
+              <p>AI 요약 기능 연계 (ChatGPT API), 앱 서비스화, 지자체/환경단체 협업 등으로 확장할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>8. 참고 문헌(예시)</h3>
+            <div class="body">
+              <p class="muted">환경부(2024), WWF(2023), UNEP(2023), The Guardian, National Geographic 등</p>
+            </div>
+          </div>
+        </div>
+
+        <footer class="card" style="margin-top:14px">요약: Plastic5는 신뢰성 있는 자료를 기반으로 5분 만에 미세플라스틱 저감 실천법을 제공하는 청소년 주도형 정보 큐레이션 서비스입니다.</footer>
+      </article>
+
+      <aside>
+        <div class="card">
+          <h3>빠른 액션</h3>
+          <div class="side-actions" style="margin-top:8px">
+            <button class="action" id="copySummary">요약 복사</button>
+            <button class="ghost" id="print">인쇄하기</button>
+            <button class="ghost" id="toggleDark">다크모드 토글</button>
+            <button class="ghost" id="download">HTML 다운로드</button>
+          </div>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid #f1f5f9" />
+          <h4>팀 체크리스트</h4>
+          <ul style="padding-left:16px;margin-top:8px;color:var(--muted)">
+            <li>팀원 4~6명 구성</li>
+            <li>자료 조사 담당자 지정</li>
+            <li>SNS 운영 담당자 지정</li>
+            <li>월별 콘텐츠 캘린더 작성</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>문의 & 사용법</h4>
+          <p class="muted" style="font-size:13px">이 HTML은 단일 파일로 CSS, JS가 포함되어 있습니다. 아래 버튼으로 요약을 복사하거나 인쇄, 다운로드할 수 있습니다.</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    // Accordion toggle
+    document.querySelectorAll('.section h3').forEach(h => {
+      h.addEventListener('click', () => {
+        const section = h.parentElement;
+        const open = section.getAttribute('data-open') === 'true' || section.hasAttribute('data-open');
+        // close others
+        document.querySelectorAll('.section').forEach(s => s.removeAttribute('data-open'));
+        if(!open) section.setAttribute('data-open', 'true');
+      });
+    });
+
+    // initial collapse behaviour
+    document.querySelectorAll('.section').forEach(s => {
+      const body = s.querySelector('.body');
+      if(!s.hasAttribute('data-open')) body.style.display = 'none';
+      else body.style.display = 'block';
+      s.addEventListener('click', e => {
+        if(e.target.tagName.toLowerCase() === 'h3') return; // handled above
+      });
+    });
+
+    // Observe attribute changes to toggle body
+    const observer = new MutationObserver(() => {
+      document.querySelectorAll('.section').forEach(s => {
+        const body = s.querySelector('.body');
+        if(s.hasAttribute('data-open')) body.style.display = 'block'; else body.style.display = 'none';
+      })
+    });
+    document.querySelectorAll('.section').forEach(s => observer.observe(s, {attributes:true}));
+
+    // Copy summary
+    const copyBtn = document.getElementById('copySummary');
+    copyBtn.addEventListener('click', async () => {
+      const summary = `Plastic5 - 5분 안에 플라스틱 솔루션\n\n요약: Plastic5는 신뢰성 있는 자료를 기반으로 5분 만에 미세플라스틱 저감 실천법을 제공하는 청소년 주도형 정보 큐레이션 서비스입니다.\n\n목표: 신뢰도 높은 자료 요약/전파, 실천율 향상\n채널: SNS, 웹사이트\n운영(초기): 1개월 조사 → 2개월 콘텐츠 → 3개월 피드백 → 4~6개월 확장`;
+      try{
+        await navigator.clipboard.writeText(summary);
+        copyBtn.textContent = '복사됨 ✅';
+        setTimeout(()=> copyBtn.textContent = '요약 복사',1500);
+      }catch(e){
+        alert('복사 실패: 클립보드 권한이 필요합니다.');
+      }
+    });
+
+    // Print
+    document.getElementById('print').addEventListener('click', () => window.print());
+
+    // Dark mode toggle (simple)
+    let dark = false;
+    document.getElementById('toggleDark').addEventListener('click', () => {
+      dark = !dark;
+      if(dark){
+        document.documentElement.style.setProperty('--bg','#071923');
+        document.body.style.background = 'linear-gradient(180deg,#03121a,#07212b)';
+        document.querySelectorAll('.card').forEach(c => c.style.background = '#06171d');
+        document.querySelectorAll('.card').forEach(c => c.style.color = '#dff6f3');
+      } else {
+        document.documentElement.style.removeProperty('--bg');
+        document.body.style.background = 'linear-gradient(180deg,#eef2f6 0%, #f8fafc 100%)';
+        document.querySelectorAll('.card').forEach(c => c.style.background = 'var(--card)');
+        document.querySelectorAll('.card').forEach(c => c.style.color = 'inherit');
+      }
+    });
+
+    // Download HTML file
+    document.getElementById('download').addEventListener('click', () => {
+      const blob = new Blob([document.documentElement.outerHTML], {type:'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Plastic5_report.html';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
